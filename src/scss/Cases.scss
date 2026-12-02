@@ -44,6 +44,15 @@
     margin: 0 0 10px 0;
   }
 
+  &__project-title a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  &__project-title a:hover {
+    text-decoration: underline;
+  }
+
   &__desc {
     font-family: "GT Eesti Pro Display";
     font-weight: 100;

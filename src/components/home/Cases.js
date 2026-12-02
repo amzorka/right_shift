@@ -78,7 +78,15 @@ export default function Cases() {
             className="cases__image"
           />
           <div className="cases__content">
-            <h3 className="cases__project-title">Зачётка AI</h3>
+            <h3 className="cases__project-title">
+              <a
+                href="https://zachetka.pro"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Зачётка AI
+              </a>
+            </h3>
             <p className="cases__desc">
               Зачётка AI — лучшая нейросеть для студентов по качеству работ:
               курсовая, реферат или ВКР, оформленные по ГОСТу, за 5–7 минут. Под
