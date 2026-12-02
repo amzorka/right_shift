@@ -1,7 +1,7 @@
 import "../../scss/Cases.scss";
 import polina from "../../images/polina.png";
 import prime2u from "../../images/prime2u.png";
-import zachetkaAI from "../../images/zachetka-ai.jpg";
+import zachetkaAI from "../../images/zachetka-ai.png";
 import giftup from "../../images/giftup.png";
 import primeDiamonds from "../../images/prime-diamonds.png";
 import mobile1 from "../../images/mobile1.png";
