@@ -1,6 +1,7 @@
 import "../../scss/Cases.scss";
 import polina from "../../images/polina.png";
 import prime2u from "../../images/prime2u.png";
+import zachetkaAI from "../../images/zachetka-ai.jpg";
 import giftup from "../../images/giftup.png";
 import primeDiamonds from "../../images/prime-diamonds.png";
 import mobile1 from "../../images/mobile1.png";
@@ -70,6 +71,35 @@ export default function Cases() {
         <div className="cases__divider"></div>
 
         {/* Проект 3 */}
+        <div className="cases__item">
+          <img
+            src={zachetkaAI}
+            alt="Зачётка AI — мобильное приложение для студентов"
+            className="cases__image"
+          />
+          <div className="cases__content">
+            <h3 className="cases__project-title">Зачётка AI</h3>
+            <p className="cases__desc">
+              Зачётка AI — лучшая нейросеть для студентов по качеству работ:
+              курсовая, реферат или ВКР, оформленные по ГОСТу, за 5–7 минут. Под
+              капотом — собственная дообученная LLM и десятки интеграций: от
+              платёжных систем и эквайринга до сквозной аналитики. Отдельно мы
+              выстроили сбор данных для маркетинга: каждый шаг пользователя
+              превращается в метрику, а метрика — в решение.
+            </p>
+            <br />
+            <p className="cases__desc">
+              Продукт живёт не только в вебе: мы сделали полноценное мобильное
+              приложение с подпиской, персональным ИИ-репетитором и маскотом
+              Кингом. Из генератора работ Зачётка выросла в студенческую правую
+              руку.
+            </p>
+          </div>
+        </div>
+
+        <div className="cases__divider"></div>
+
+        {/* Проект 4 */}
         <div className="cases__item">
           <img src={giftup} alt="GiftUp" className="cases__image" />
           <div className="cases__content">
